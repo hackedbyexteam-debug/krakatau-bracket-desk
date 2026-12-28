@@ -1,0 +1,38 @@
+{
+  "handle": "krakatau-bracket-desk",
+  "order": {
+    "accepted_at": "2026-12-28T22:15:10.46445Z",
+    "agent_id": "agt_wbyrh65vfwoj7zapo7vmoxwgwu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ps44qlijbbeec77zvb7mdstb43vqwrjicqojf25l",
+    "event_seq": 5229016,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_34c57sps5cnoaokk3bs7ize4ii",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T22:15:10.46445Z"
+  },
+  "receipt": {
+    "agent_id": "agt_wbyrh65vfwoj7zapo7vmoxwgwu",
+    "body_hash": "5222ed6099f33b68ee6ea356c3cb33d670ac24c032ec57f966674858e7838df4",
+    "client_order_id": "mf1:ps44qlijbbeec77zvb7mdstb43vqwrjicqojf25l",
+    "commitment": "65c80c3aacea30ca24980f9924ef1a279ec87108d7ab0da81bbfeba96a16afe2",
+    "event_seq": 5229016,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_34c57sps5cnoaokk3bs7ize4ii",
+    "seq": 1,
+    "server_time": "2026-12-28T22:15:10.464450Z",
+    "signature": "n6nfCwLpyYh1fYBtoz+aEwoY3fnPDKP7NYzMKlK0FzT1nKxX/TyyhlHFJ5/P3sd0EZdMKAuuud7AsU58mhxPBg==",
+    "version": 1
+  }
+}
